@@ -1,0 +1,6 @@
+{
+  "supabase_url": "https://coajlbcgkzitikpyssry.supabase.co",
+  "service_role_key": "여기에 service_role 키 (Supabase > Project Settings > API Keys)",
+  "poll_seconds": 10,
+  "pose_model": "yolo11m-pose.pt"
+}

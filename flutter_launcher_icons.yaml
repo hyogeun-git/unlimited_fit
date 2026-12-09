@@ -1,0 +1,17 @@
+# 앱 아이콘 설정 (tools/beta_setup.ps1 이 사용해요)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  remove_alpha_ios: true
+  adaptive_icon_background: "#1E2128"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
+  windows:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    icon_size: 256
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#16181D"
+    theme_color: "#5AB8F0"
